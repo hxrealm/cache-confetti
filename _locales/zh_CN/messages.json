@@ -1,0 +1,47 @@
+{
+  "ext_name": {
+    "message": "Cache Confetti"
+  },
+  "ext_description": {
+    "message": "一键清除当前站点的所有浏览数据。"
+  },
+  "popup_title": {
+    "message": "清除站点数据"
+  },
+  "domain_label": {
+    "message": "当前站点："
+  },
+  "warning_text": {
+    "message": "将清除该站点的所有缓存、Cookie 和存储数据。"
+  },
+  "confirm_btn": {
+    "message": "确认清除"
+  },
+  "cancel_btn": {
+    "message": "取消"
+  },
+  "clearing": {
+    "message": "清除中…"
+  },
+  "success_msg": {
+    "message": "已清除"
+  },
+  "fail_msg": {
+    "message": "清除失败："
+  },
+  "error_no_tab": {
+    "message": "无法获取当前标签页。"
+  },
+  "error_internal": {
+    "message": "无法在此页面使用：Chrome 内部页面不支持清除数据。"
+  },
+  "error_unknown_url": {
+    "message": "无法识别该页面的地址。"
+  },
+  "error_generic": {
+    "message": "错误："
+  },
+  "loading": {
+    "message": "加载中…"
+  }
+}

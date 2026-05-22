@@ -1,0 +1,47 @@
+{
+  "ext_name": {
+    "message": "Cache Confetti"
+  },
+  "ext_description": {
+    "message": "Clear all browsing data for the current site with one click."
+  },
+  "popup_title": {
+    "message": "Clear Site Data"
+  },
+  "domain_label": {
+    "message": "Current site:"
+  },
+  "warning_text": {
+    "message": "This will clear all cache, cookies, and stored data for this site."
+  },
+  "confirm_btn": {
+    "message": "Clear Now"
+  },
+  "cancel_btn": {
+    "message": "Cancel"
+  },
+  "clearing": {
+    "message": "Clearing…"
+  },
+  "success_msg": {
+    "message": "Cleared"
+  },
+  "fail_msg": {
+    "message": "Failed to clear:"
+  },
+  "error_no_tab": {
+    "message": "Unable to get the current tab."
+  },
+  "error_internal": {
+    "message": "Cannot be used on this page: Chrome internal pages do not support clearing data."
+  },
+  "error_unknown_url": {
+    "message": "Unable to recognize this page's address."
+  },
+  "error_generic": {
+    "message": "Error:"
+  },
+  "loading": {
+    "message": "Loading…"
+  }
+}
