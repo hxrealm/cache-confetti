@@ -1,4 +1,4 @@
-# Cache Confetti
+# Cache Clear
 
 A Chrome extension that clears all browsing data for the current site with one click.
 

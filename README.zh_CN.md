@@ -1,4 +1,4 @@
-# Cache Confetti
+# Cache Clear
 
 一个点击即可清除当前站点所有浏览器数据的 Chrome 扩展。
 
